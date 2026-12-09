@@ -6,6 +6,8 @@ pipeline {
 
         stage('Checkout') {
             steps {
+                git branch: 'main',
+                credentialsId: 'git_cred'
                 git 'https://github.com/manoharbavandla1/AWS.git'
             }
         }
