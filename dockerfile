@@ -1,9 +1,7 @@
-FROM python:3.12-slim
+FROM python:3.11
 
 WORKDIR /app
 
-COPY page.py .
-
-EXPOSE 5000
+COPY . .
 
 CMD ["python", "page.py"]
